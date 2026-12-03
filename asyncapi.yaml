@@ -24,6 +24,7 @@ operations:
     summary: Initierar evaluering av regeln
     channel:
       $ref: "#/channels/regel.requests"
+    reply:
       channel:
         $ref: "#/channels/regel.responses"
 
@@ -123,8 +124,7 @@ components:
             - Error
         error:
           $ref: "#/components/schemas/RegelErrorInformation"
-          description: Finns endast när utfall är Error, annars null
-          nullable: true
+          description: Finns endast när utfall är Error, annars exkluderas fältet
 
   messages:
     RegelRequestMessage:
