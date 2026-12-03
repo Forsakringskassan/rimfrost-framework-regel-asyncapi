@@ -1,3 +1,16 @@
+## 2.0.0 (2026-12-03)
+
+### Breaking changes
+
+-  Switch to gradle from maven ([8f305](https://github.com/Forsakringskassan/rimfrost-framework-regel-asyncapi/commit/8f305369f427b0f) Lars Persson)  
+
+### Features
+
+-  Switch to gradle from maven ([8f305](https://github.com/Forsakringskassan/rimfrost-framework-regel-asyncapi/commit/8f305369f427b0f) Lars Persson)  
+
+### Dependency updates
+
+- update forsakringskassan/.github digest to 1c8b290 ([36372](https://github.com/Forsakringskassan/rimfrost-framework-regel-asyncapi/commit/36372bb38a4bc12) renovate[bot])  
 # rimfrost-framework-regel-asyncapi changelog
 
 Changelog of rimfrost-framework-regel-asyncapi.
